@@ -1,13 +1,3 @@
-		
-15. Write a program to calculate the area of a triangle by implementing the following four
-types of user-defined functions:
-                      15.1) No Arguments, No Return Value
-                      15.2) Arguments, No Return Value
-                      15.3) No Arguments, Returns a Value
-                      15.4) Arguments, Returns a Value	
-
-
-
 			#include <stdio.h>
 			float base, height; // global variables used by no-argument functions
 			
