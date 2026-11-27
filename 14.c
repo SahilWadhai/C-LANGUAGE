@@ -1,7 +1,3 @@
-			
-14. Write a program to find the factorial of a given number using a user-defined function.
-
-
 			#include <stdio.h>
 			// Function declaration
 			long factorial(int n);
